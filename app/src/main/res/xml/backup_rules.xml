@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Selif — Backup Rules
+    Defines what data should be included/excluded from backup
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="selif_preferences.preferences_pb"/>
+        <exclude domain="database" path="selif_database"/>
+        <exclude domain="cache" path="exoplayer"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="selif_preferences.preferences_pb"/>
+        <exclude domain="database" path="selif_database"/>
+        <exclude domain="cache" path="exoplayer"/>
+    </device-transfer>
+</data-extraction-rules>
